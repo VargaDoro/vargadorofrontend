@@ -1,23 +1,24 @@
-import logo from './logo.svg';
+import { createBrowserRouter, RouterProvider } from 'react-router';
 import './App.css';
+import HomePage from './pages/HomePage';
+import { EsemenyProvider } from './contexts/EsemenyContext';
 
+const router = createBrowserRouter([
+  {
+    path:"/", element: <HomePage/>
+  }
+])
 function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+        Esemenyek neked
       </header>
+      <article>
+        <EsemenyProvider>
+          <RouterProvider router={router}/>
+        </EsemenyProvider>
+      </article>
     </div>
   );
 }

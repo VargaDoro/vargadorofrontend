@@ -1,0 +1,16 @@
+.kartyak{
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+}
+
+@media screen and (max-width:600px) {
+    .kartyak{
+        grid-template-columns: 1fr 2fr;
+    }
+}
+
+@media screen and (max-width:350px) {
+    .kartyak{
+        grid-template-columns: 1fr;
+    }
+}
